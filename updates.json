@@ -1,7 +1,151 @@
 {
-  "generated": "2026-12-08T02:31:09.331Z",
+  "generated": "2026-12-08T18:38:41.310Z",
   "source": "Steam ISteamNews (auto) + manual entries",
   "updates": [
+    {
+      "id": "steam-1851095567591013",
+      "manual": false,
+      "version": "v0.21.0.0",
+      "title": "Phasmophobia December Update Patch Notes",
+      "logAdded": "08 December 2026",
+      "gameRelease": "08 December 2026",
+      "date": 1796731248,
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591013",
+      "sections": [
+        {
+          "heading": "Patch Notes",
+          "text": [
+            "Welcome back, Ghost Hunters. Today, we have released the last Phasmophobia update for 2026, featuring two major content drops; the 42 Edgefield Road rework and our Player Character Visual Update (featuring lots of new cosmetic options), as well as the return of the seasonal Winter’s Jest event. This update is out now for all platforms. 42 Edgefield Road ReworkThis cozy house turned into something much more than a home for the living... 42 Edgefield Road has received a fresh coat of paint, sporting a complete visual overhaul with all new assets, interactable props to play with, and secrets to discover. The base layout remains similar, but several areas including the basement and kitchen have been redesigned to improve the experience in a way that creates unique moments and character for each location. Player Character Visual Update We're continuing our work to improve the player expression and experience in Phasmophobia by launching our biggest update to character customisation to date, building on the new improved character visuals in the Resonance update. New shaders and materials for all bodies, clothes, eyes, and hair have been added to raise the quality bar of the character models, and each character face has been improved to ensure that all the base player models are more unique from each other. A new UI overhaul has been implemented to help navigate all the new cosmetic items and their colour/texture options, get out there and rock that chique cowboy-hat/striped cardigan combo! Winter's Jest 2026 Krampus returns this holiday season, have you been naughty or nice this year? Earn points throughout the event and claim new cosmetic rewards when the community goal has been reached. As long as you have contributed points during the Winter's Jest 2026 event, and the community goal has been reached, you'll be able to claim the rewards when you next play even if the event is over."
+          ],
+          "items": []
+        },
+        {
+          "heading": "General Fixes",
+          "text": [],
+          "items": [
+            "Fixed an issue that caused the Colour Blind Mode to not work correctly.",
+            "Fixed an issue where new players were receiving the Phasmophobia by Alan Wake event ID Card & Badges despite the event having finished.",
+            "Fixed an issue that caused the Tripod entry to be missing in quick loadouts.",
+            "Fixed an issue where starting a Contract while not focused on the menu board caused heavy visual stuttering.",
+            "Fixed an issue that caused some Tripods to snap back to their Truck position when dropped.",
+            "Fixed an issue that caused players to not be notified when the Dowsing Rods are unlocked.",
+            "Fixed an issue in Multiplayer where joining players character model overrode the ID picture of the host in the Customisation menu.",
+            "Fixed an issue that caused dead players' Journals to still be visible.",
+            "Fixed an issue that caused the buttons in the Journal to break when a player is disconnected from multiplayer.",
+            "Fixed an animation issue when cycling to a prop while Equipment was in use, causing player hands to not be properly placed back at their side.",
+            "Fixed an animation issue where the player’s Watch animation could be interrupted by pressing the item placement input.",
+            "Fixed an animation issue where viewing the Watch and cycling inventory caused the left arm to jitter.",
+            "Fixed an issue in the multiplayer Warehouse where the strings on the noticeboard would overlay the Kicked notice."
+          ]
+        },
+        {
+          "heading": "Player Character Fixes",
+          "text": [],
+          "items": [
+            "Fixed an issue that caused the Alan Wake Trousers to clip through a Sweater on a female character model.",
+            "Fixed an issue causing some sweaters to clip through Alan Wake's Belt.",
+            "Fixed an issue where the Maple Lodge Cap displayed an incorrect name and description.",
+            "Fixed an animation issue that caused the player’s hand to pop back unnaturally when using the Tier 2 UV Light.",
+            "Fixed an issue where custom movement speeds didn't match the players walk/run animations.",
+            "Fixed an issue where Saga Anderson’s FBI jacket covered a large section of a player's view when crouched and sprinting.",
+            "Fixed an issue where the player’s elbow clipped when looking down while holding the Music Box.",
+            "Fixed an issue where Saga Anderson's FBI Jacket would clip through some T-Shirts on Female character models.",
+            "Fixed an issue with the Kira Calçada character model that caused slight hair clipping when a hat was equipped."
+          ]
+        },
+        {
+          "heading": "Equipment Fixes",
+          "text": [],
+          "items": [
+            "Fixed the missing Tier 3 Dowsing Rod icon in the Shop and equipment manager.",
+            "Fixed an issue where Tier 3 Sanity Medication would not play any sound when used.",
+            "Fixed an issue with the Tier 1 & 2 Video Camera, where dropping it during the open/close animation did not cancel the animation.",
+            "Fixed an issue where the Dowsing Rods distance values were displayed incorrectly in the Shop.",
+            "Fixed an issue that caused Equipment to bob when walking backwards whilst looking up.",
+            "Fixed an issue where the Tier 3 Igniter lid would remain open after using Incense.",
+            "Fixed an animation issue that caused the Tier 3 Sound Recorder to use the wrong animation when recording.",
+            "Fixed an issue when cycling equipment where the Tier 1 EMF Reader would cause it’s held animation to be incorrect."
+          ]
+        },
+        {
+          "heading": "Ghost Fixes",
+          "text": [],
+          "items": [
+            "Fixed an issue causing constant door creaking for non-hosts when a Yurei hunts in multiplayer.",
+            "Fixed an issue that caused Ghost events to not always end when the Ghost walks up to a player."
+          ]
+        },
+        {
+          "heading": "Location Fixes",
+          "text": [],
+          "items": [
+            "Fixed an issue in 10 Ridgeview Court that caused the porch lights to no longer cast shadows as the player approaches from the van.",
+            "Fixed an issue in 10 Ridgeview Court that caused the light from the master bedroom to leak into the kitchen.",
+            "Fixed an issue in Prison Restricted where the lock icon would not appear on the door during a Cursed Hunt.",
+            "Fixed an issue on Prison where the Tarot Cards could spawn hidden under a prop in the entrance.",
+            "Fixed multiple lighting issues in Sunny Meadows, including light leaking from multiple rooms, some light sources being permanently on, and weather condition lighting leaking into some rooms.",
+            "Fixed an issue that prevented UV Fingerprints on some light switches on Point Hope from being photographed.",
+            "Fixed an issue on 13 Willow Street where the windows in the studio had incorrect reflections while lamps were on.",
+            "Fixed an issue in Brownstone High School where players were able to climb on hiding spot shelves.",
+            "Fixed an issue in Grafton Farmhouse where the fridge doors would break if the hiding place was blocked.",
+            "Fixed an issue in Point Hope where players could get stuck on the wall in the Lantern Room by the stairs.",
+            "Fixed an issue in Point Hope that caused certain props to be culled at very short distances.",
+            "Fixed an issue on Bleasdale Farmhouse where the fridge freezer doors in the Attic Space would clip into the wall when fully open.",
+            "Fixed an issue on 6 Tanglewood Drive that caused streetlamps to be culled, presenting performance issues.",
+            "Fixed an issue on Nell’s Diner where entering the code to the safe could lock the player camera.",
+            "Fixed an issue in Nell’s Diner where the urinals would be constantly flowing with no sound.",
+            "Fixed an issue in Bleasdale Farmhouse where the candle flame textures in the Attic Bedroom were not double sided.",
+            "Fixed an issue on Point Hope where the pool table balls would fade in inconsistently.",
+            "Fixed an issue on Point Hope where the small boat props in the Living Room would fade in inconsistently.",
+            "Fixed an issue in 10 Ridgeview Court where no audio was present on any cupboard and cabinet doors."
+          ]
+        },
+        {
+          "heading": "VR Fixes",
+          "text": [],
+          "items": [
+            "Fixed an issue that caused equipment to float in the air if a player disconnects while holding equipment.",
+            "Fixed an issue where players were unable to pick up equipment dropped by players that disconnected.",
+            "Fixed an issue where turning, either physically or using a controller, was not working correctly.",
+            "Fixed an issue with the Parabolic Microphone where if a player turned two on, then turned one off, the muffled audio effect was removed.",
+            "Fixed an issue with the Monkey Paw where the \"I Wish to Leave\" wish did not slow down players.",
+            "Fixed an issue where players picking up cameras near tents stopped them from working.",
+            "Fixed an issue for PlayStation VR2 where the player menu could not be hidden after leaving a multiplayer Contract while it's visible.",
+            "Fixed an issue where the Tier 2 Head Gear light was obstructed by some hats."
+          ]
+        },
+        {
+          "heading": "Console Specific Fixes",
+          "text": [],
+          "items": [
+            "Fixed an issue that caused the Boombox to be missing from the lobby for console players.",
+            "Fixed a spot where XBOX players could get stuck in Brownstone High School Classroom 1.",
+            "Fixed a PS5 issue on 6 Tanglewood Drive where the two light switches next to the Utility Room door would glow red.",
+            "Fixed an issue on 13 Willow Street where PS5 players hands could get stuck in their animation after using the Haunted Mirror for first time."
+          ]
+        },
+        {
+          "heading": "Known Issues",
+          "text": [
+            "If you encounter any issues with the update, please don't hesitate to contact us via our Help Centre. (Note: the Help Centre cannot protect you from Krampus attacks. No one can.)"
+          ],
+          "items": [
+            "Maple Lodge is not currently included in the Winter's Jest map rotation.",
+            "Sound is muffled while walking through the garage door in 42 Edgefield Road.",
+            "The Amp in the left corner of the Garage in 42 Edgefield Road is always on and cannot be turned off.",
+            "Changing audio output from the currently selected audio setting to any of the other audio options such as Mono, Quad, Surround, 5.1 or 7.1 will break the audio output, causing the audio to become either non existent or very quiet.",
+            "Interior and exterior object render issues when the player closes the Garage Door in 42 Edgefield Road.",
+            "Starting a contract while a player is rapidly changing between menus causes one player to be stuck in the truck, and one player remaining stuck in the lobby.",
+            "With the game quality set to medium, there are various light bleeding and shadow popping issues around 42 Edgefield Road, notably present in the basement.",
+            "After leaving a contract, the single player and tutorial buttons may load the player into a lobby.",
+            "Players can sometimes claim a Perfect Investigation Bonus even after dying.",
+            "Performance issues on XBOX can cause frame rate drops which additionally affect sound input and output in multiplayer lobbies.",
+            "If a multiplayer host opens a lobby with the ‘challenge mode’ equipment loadout, finishes the contract, adjusts the difficulty away from challenge mode without changing the loadout, then loads into a new contract, their equipment will be desynced. This desync affects both which tier of equipment is loaded for each player, and also which equipment is being picked up/ placed.",
+            "The Watch cannot be brought up if it is bound to left or right on the D-Pad."
+          ]
+        }
+      ]
+    },
     {
       "id": "steam-1850460853003813",
       "manual": false,
