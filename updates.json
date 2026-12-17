@@ -1,7 +1,88 @@
 {
-  "generated": "2026-12-17T05:59:14.602Z",
+  "generated": "2026-12-17T22:10:26.377Z",
   "source": "Steam ISteamNews (auto) + manual entries",
   "updates": [
+    {
+      "id": "steam-1852363463733619",
+      "manual": false,
+      "version": "v0.21.1.0",
+      "title": "Phasmophobia Patch Notes",
+      "logAdded": "17 December 2026",
+      "gameRelease": "17 December 2026",
+      "date": 1797539681,
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733619",
+      "sections": [
+        {
+          "heading": "Patch Notes",
+          "text": [
+            "Welcome back, Ghost Hunters. Fantastic work surviving Krampus and completing the Winter's Jest Community Goal! The Krampus Watch ID Card & Badge set is now available for all players who log in during the event."
+          ],
+          "items": []
+        },
+        {
+          "heading": "General Fixes",
+          "text": [],
+          "items": [
+            "Fixed an issue that caused a 'Failed to Load il2cpp' error when launching the game on PC.",
+            "Fixed an issue where changing audio settings cause audio to stop playing or become very quiet.",
+            "Fixed a visual issue with the My Neighbour the Alien book.",
+            "Fixed an issue where rapidly changing menus while starting a contract could cause a player to load in stuck in the truck, while one player remains stuck in the lobby.",
+            "Fixed an issue where the player was able to get a Perfect Investigation Bonus even after dying.",
+            "Fixed an issue where loading into a Challenge Mode contract could cause items to desync in multiplayer."
+          ]
+        },
+        {
+          "heading": "Location Fixes",
+          "text": [],
+          "items": [
+            "Fixed an issue where the Candy Canes for Krampus were blocked in the Willow Street Pantry room while playing a difficulty with no Hiding Spots available.",
+            "Fixed an issue on Brownstone School where crouching next to a blocked hiding spot caused nearby objects to disappear.",
+            "Fixed an issue on Brownstone School where the Ghost could not see players crouching behind blocked hiding spots.",
+            "Fixed an unintentional hiding spot behind the curtain in the upstairs hallway on Edgefield Road.",
+            "Fixed an unintentional hiding spot behind the amp in the garage on Edgefield Road.",
+            "Fixed an unintentional hiding spot behind the table in the living room on Edgefield Road.",
+            "Fixed an unintentional hiding spot behind the sink in the bathroom on Edgefield Road.",
+            "Fixed an unintentional hiding spot behind the locker door in the basement on Edgefield Road.",
+            "Fixed an issue causing the Bone not to spawn in Winter's Jest version of Nell's Diner.",
+            "Fixed a lighting issue on the Living Room ceiling on Ridgeview Court.",
+            "Fixed an issue where the Amp attached to the cassette player in the Edgefield Road garage could not be turned off, continuously triggering the Parabolic Mic and Sound Sensor.",
+            "Fixed an issue that caused sound to muffle when walking in and out of the garage door on Edgefield Road.",
+            "Fixed an issue where the large speaker in the left corner of the Edgefield Road garage could be switched on even when the Fusebox was off.",
+            "Fixed an issue with items popping in and out as the garage door closes in Edgefield Road.",
+            "Fixed an issue with the Medium quality preset causing lighting issues with the Basement Lights in Edgefield Road.",
+            "Fixed an issue that caused objects to pop in and out when walking around the utility room in Bleasdale Farmhouse."
+          ]
+        },
+        {
+          "heading": "Equipment Fixes",
+          "text": [],
+          "items": [
+            "Fixed an issue where the T3 Head Gear's night vision was affected by whether the Fusebox started on or off on Brownstone.",
+            "Fixed an issue that caused the T3 Incense to visually stretch if it got caught on the Christmas decorations in Ridgeview Court.",
+            "Fixed an issue where the Tarot Cards could play the wrong animations if the T3 firelight had been used or T3 Incense was being carried by the player.",
+            "Fixed an issue with the 'live camera feed' setting, where Video Cameras with 'live camera feed' off had no static shader to show that night vision is enabled.",
+            "Fixed an issue where the Watch could not be brought up when bound to the left or right D-Pad buttons."
+          ]
+        },
+        {
+          "heading": "Console Specific Fixes",
+          "text": [],
+          "items": [
+            "Fixed an XBOX issue that caused the game to crash when opening CCTV during multiplayer Contracts.",
+            "Fixed an XBOX issue that caused the free trial to prematurely expire on first launch, blocking access to all game modes.",
+            "Fixed a performance issue on XBOX where frame rate drops affected audio input and output in multiplayer lobbies.",
+            "Fixed an issue that prevented the graphics rendering on XBOX from operating at full performance, resulting in significantly improved FPS."
+          ]
+        },
+        {
+          "heading": "Player Character Fixes",
+          "text": [],
+          "items": [
+            "Fixed an issue with the Cowboy Hat cosmetic that caused it to face the wrong way."
+          ]
+        }
+      ]
+    },
     {
       "id": "steam-1851095567591013",
       "manual": false,
